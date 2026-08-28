@@ -1,0 +1,141 @@
+{
+  "name": "home",
+  "type": "page",
+  "url": "/home",
+  "params": {},
+  "variables": [
+    {
+      "name": "pets",
+      "type": "open-api",
+      "id": "open-api"
+    }
+  ],
+  "children": [
+    {
+      "name": "Badge",
+      "nodeName": "bln-badge",
+      "elementId": "",
+      "attributes": [
+        {
+          "property": "core",
+          "value": ""
+        },
+        {
+          "property": "data-id",
+          "value": "70LXEX"
+        }
+      ],
+      "classList": [],
+      "conditionalClasses": [],
+      "conditionalStyles": [],
+      "contentType": "text",
+      "displayExpression": "",
+      "events": {},
+      "iterate": {
+        "array": "",
+        "variable": "",
+        "trackByIndex": false
+      },
+      "styles": [
+        {
+          "property": "--bln-badge-default-color",
+          "value": "#d12929",
+          "enabled": true
+        }
+      ],
+      "children": [],
+      "comments": "",
+      "type": "core-component",
+      "expressions": []
+    },
+    {
+      "name": "Date Time Picker",
+      "nodeName": "bln-date-time-picker",
+      "elementId": "",
+      "attributes": [
+        {
+          "property": "core",
+          "value": ""
+        },
+        {
+          "property": "data-id",
+          "value": "qKYjNc"
+        }
+      ],
+      "classList": [],
+      "conditionalClasses": [],
+      "conditionalStyles": [],
+      "contentType": "text",
+      "displayExpression": "",
+      "events": {},
+      "iterate": {
+        "array": "",
+        "variable": "",
+        "trackByIndex": false
+      },
+      "styles": [],
+      "children": [],
+      "comments": "",
+      "type": "core-component",
+      "expressions": [
+        {
+          "expression": "\"asfasf\"",
+          "to": "label"
+        },
+        {
+          "expression": "\"datetime\"",
+          "to": "type"
+        }
+      ],
+      "formControl": {
+        "modelName": "value"
+      }
+    },
+    {
+      "name": "Dropdown Menu",
+      "nodeName": "bln-dropdown-menu",
+      "elementId": "",
+      "attributes": [
+        {
+          "property": "core",
+          "value": ""
+        },
+        {
+          "property": "data-id",
+          "value": "lHhNtC"
+        }
+      ],
+      "classList": [],
+      "conditionalClasses": [],
+      "conditionalStyles": [],
+      "contentType": "text",
+      "displayExpression": "",
+      "events": {},
+      "iterate": {
+        "array": "",
+        "variable": "",
+        "trackByIndex": false
+      },
+      "styles": [
+        {
+          "property": "--bln-dropdown-menu-button-bg-color",
+          "value": "#f07575",
+          "enabled": true
+        }
+      ],
+      "children": [],
+      "comments": "",
+      "type": "core-component",
+      "expressions": [
+        {
+          "expression": "[{\n        label: \"My Item 1\",\n        evaluateLabel: false,\n        onClick: \"link\",\n        link: {\n            type: \"url\",\n            path: \"google.com\",\n            evaluate: false\n        },\n        openIn: \"new-window\"\n    },\n    {\n        label: \"My Item 2\",\n        evaluateLabel: false,\n        onClick: \"link\",\n        openIn: \"current-window\"\n    }\n]",
+          "to": "menuItems"
+        },
+        {
+          "expression": "\"gg\"",
+          "to": "label"
+        }
+      ]
+    }
+  ]
+}
